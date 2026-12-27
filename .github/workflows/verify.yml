@@ -1,0 +1,36 @@
+name: Verify Data & Checksums
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate JSON files
+        run: |
+          python3 -m json.tool index.json > /dev/null
+          for f in Year/*/*.json Islamic-Dates/*/*.json; do
+            python3 -m json.tool "$f" > /dev/null
+          done
+
+      - name: Download official MUIS PDFs & verify SHA-256
+        run: ./scripts/download_muis_pdfs.sh
+
+      - name: Verify all SHA-256, SHA-1, and MD5 checksums
+        run: ./scripts/verify_hashes.sh
+
+      - name: Cross-check JSON prayer times against official MUIS PDFs
+        run: python3 scripts/verify_json_vs_pdf.py

@@ -1,5 +1,7 @@
 # 🕌 SG MUIS Prayer Time & Islamic Dates Data Archive (2024–2027)
 
+[![Verify Data & Checksums](https://github.com/ashcoding/sg-muis-prayer-data/actions/workflows/verify.yml/badge.svg)](https://github.com/ashcoding/sg-muis-prayer-data/actions/workflows/verify.yml)
+
 A public, verifiable JSON archive of **Singapore Muslim Prayer Timetables** and **Key Islamic Dates** sourced from **data.gov.sg** and **MUIS (Majlis Ugama Islam Singapura)**.
 
 This repository serves as:
@@ -21,8 +23,10 @@ This repository serves as:
 ## 📂 Repository Structure
 
 ```text
+├── .github/workflows/verify.yml              # CI: downloads MUIS PDFs, verifies hashes & JSON vs PDF match
 ├── README.md
 ├── LICENSE
+├── index.json                                # Machine-readable manifest of years, file paths & data.gov.sg IDs
 ├── CHECKSUMS.sha256 / .sha1 / .md5           # Hashes for all committed JSON files
 ├── CHECKSUMS_MUIS_PDF.sha256 / .sha1 / .md5  # Hashes for official MUIS PDFs (downloaded locally)
 ├── Year/
@@ -47,6 +51,10 @@ This repository serves as:
 ---
 
 ## 🔗 Data Sources & Pull Log
+
+> **Source Data Notes (Verbatim Preservation):**
+> - **2024 Prayer Time Format:** `data.gov.sg`'s raw 2024 dataset uses space-separated 12-hour times (e.g. `"5 44"`), whereas 2025–2027 use colon-separated times (`"05:44"`). We preserve the raw upstream values verbatim for provenance; `verify_json_vs_pdf.py` normalizes both formats when cross-checking.
+> - **2024 Key Islamic Dates PDF Typo:** MUIS's official 2024 PDF prints `Islamic New Year (1445H)` next to `1 Muharram 1446` (7 July 2024). Our extracted `SG-MUIS-Islamic-Dates-2024.json` preserves the official PDF wording verbatim.
 
 ### Prayer Timetable JSON (`data.gov.sg`)
 
