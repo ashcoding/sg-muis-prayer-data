@@ -6,8 +6,8 @@ on:
   pull_request:
     branches: [ main ]
   schedule:
-    # Run twice a month (1st and 15th at 02:00 UTC / 10:00 SGT)
-    - cron: "0 2 1,15 * *"
+    # Run quarterly on 1 Jan, 1 Apr, 1 Jul, and 1 Oct at 02:00 UTC (10:00 SGT)
+    - cron: "0 2 1 1,4,7,10 *"
   workflow_dispatch:
 
 permissions:
