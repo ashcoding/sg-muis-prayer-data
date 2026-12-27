@@ -1,0 +1,173 @@
+{
+  "year": 2027,
+  "source": "MUIS (Majlis Ugama Islam Singapura)",
+  "source_url": "https://isomer-user-content.by.gov.sg/48/4a8d0536-8441-4a35-8903-4ce20905cf51/Takwim%202027_Final.pdf",
+  "pulled_at": "2026-12-27T10:30:35+08:00",
+  "hijri_months_count": 13,
+  "events_count": 10,
+  "hijri_months": [
+    {
+      "hijri_date": "1 Syaaban 1448H",
+      "gregorian_month": "January 2027",
+      "date": "2027-01-10",
+      "gregorian_date": "10 January 2027",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Ramadan 1448H",
+      "gregorian_month": "February 2027",
+      "date": "2027-02-08",
+      "gregorian_date": "8 February 2027",
+      "day": "Monday"
+    },
+    {
+      "hijri_date": "1 Syawal 1448H",
+      "gregorian_month": "March 2027",
+      "date": "2027-03-10",
+      "gregorian_date": "10 March 2027",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Zulkaedah 1448H",
+      "gregorian_month": "April 2027",
+      "date": "2027-04-09",
+      "gregorian_date": "9 April 2027",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Zulhijjah 1448H",
+      "gregorian_month": "May 2027",
+      "date": "2027-05-08",
+      "gregorian_date": "8 May 2027",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Muharram 1449H",
+      "gregorian_month": "June 2027",
+      "date": "2027-06-06",
+      "gregorian_date": "6 June 2027",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Safar 1449H",
+      "gregorian_month": "July 2027",
+      "date": "2027-07-06",
+      "gregorian_date": "6 July 2027",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Rabiulawal 1449H",
+      "gregorian_month": "August 2027",
+      "date": "2027-08-04",
+      "gregorian_date": "4 August 2027",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Rabiulakhir 1449H",
+      "gregorian_month": "September 2027",
+      "date": "2027-09-02",
+      "gregorian_date": "2 September 2027",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Jamadilawal 1449H",
+      "gregorian_month": "October 2027",
+      "date": "2027-10-02",
+      "gregorian_date": "2 October 2027",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Jamadilakhir 1449H",
+      "gregorian_month": "October 2027",
+      "date": "2027-10-31",
+      "gregorian_date": "31 October 2027",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Rejab 1449H",
+      "gregorian_month": "November 2027",
+      "date": "2027-11-30",
+      "gregorian_date": "30 November 2027",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Syaaban 1449H",
+      "gregorian_month": "December 2027",
+      "date": "2027-12-30",
+      "gregorian_date": "30 December 2027",
+      "day": "Thursday"
+    }
+  ],
+  "events": [
+    {
+      "event": "Israk Mikraj",
+      "hijri_date": "27 Rejab 1448H",
+      "date": "2027-01-06",
+      "gregorian_date": "6 January 2027",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Nisfu Syaaban",
+      "hijri_date": "15 Syaaban 1448H",
+      "date": "2027-01-24",
+      "gregorian_date": "24 January 2027",
+      "day": "Sunday"
+    },
+    {
+      "event": "Beginning of Fasting",
+      "hijri_date": "1 Ramadan 1448H",
+      "date": "2027-02-08",
+      "gregorian_date": "8 February 2027",
+      "day": "Monday"
+    },
+    {
+      "event": "Nuzul Al-Quran",
+      "hijri_date": "17 Ramadan 1448H",
+      "date": "2027-02-24",
+      "gregorian_date": "24 February 2027",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Hari Raya Aidilfitri",
+      "hijri_date": "1 Syawal 1448H",
+      "date": "2027-03-10",
+      "gregorian_date": "10 March 2027",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Hari Raya Aidiladha",
+      "hijri_date": "10 Zulhijjah 1448H",
+      "date": "2027-05-17",
+      "gregorian_date": "17 May 2027",
+      "day": "Monday"
+    },
+    {
+      "event": "Islamic New Year (1449H)",
+      "hijri_date": "1 Muharram 1449H",
+      "date": "2027-06-06",
+      "gregorian_date": "6 June 2027",
+      "day": "Sunday"
+    },
+    {
+      "event": "Asyura Day",
+      "hijri_date": "10 Muharram 1449H",
+      "date": "2027-06-15",
+      "gregorian_date": "15 June 2027",
+      "day": "Tuesday"
+    },
+    {
+      "event": "Maulidur Rasul s.a.w",
+      "hijri_date": "12 Rabiulawal 1449H",
+      "date": "2027-08-15",
+      "gregorian_date": "15 August 2027",
+      "day": "Sunday"
+    },
+    {
+      "event": "Israk Mikraj",
+      "hijri_date": "27 Rejab 1449H",
+      "date": "2027-12-26",
+      "gregorian_date": "26 December 2027",
+      "day": "Sunday"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "year": 2024,
+  "source": "MUIS (Majlis Ugama Islam Singapura)",
+  "source_url": "https://isomer-user-content.by.gov.sg/48/18c40c0c-3f6d-4717-a0e3-6ea13c057533/Key%20Islamic%20Dates%202024.pdf",
+  "pulled_at": "2026-12-27T10:30:35+08:00",
+  "hijri_months_count": 12,
+  "events_count": 9,
+  "hijri_months": [
+    {
+      "hijri_date": "1 Rejab 1445H",
+      "gregorian_month": "January 2024",
+      "date": "2024-01-13",
+      "gregorian_date": "13 January 2024",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Syaaban 1445H",
+      "gregorian_month": "February 2024",
+      "date": "2024-02-11",
+      "gregorian_date": "11 February 2024",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Ramadhan 1445H",
+      "gregorian_month": "March 2024",
+      "date": "2024-03-12",
+      "gregorian_date": "12 March 2024",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Syawal 1445H",
+      "gregorian_month": "April 2024",
+      "date": "2024-04-10",
+      "gregorian_date": "10 April 2024",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Zulkaedah 1445H",
+      "gregorian_month": "May 2024",
+      "date": "2024-05-10",
+      "gregorian_date": "10 May 2024",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Zulhijjah 1445H",
+      "gregorian_month": "June 2024",
+      "date": "2024-06-08",
+      "gregorian_date": "8 June 2024",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Muharram 1446H",
+      "gregorian_month": "July 2024",
+      "date": "2024-07-07",
+      "gregorian_date": "7 July 2024",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Safar 1446H",
+      "gregorian_month": "August 2024",
+      "date": "2024-08-06",
+      "gregorian_date": "6 August 2024",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Rabiulawal 1446H",
+      "gregorian_month": "September 2024",
+      "date": "2024-09-05",
+      "gregorian_date": "5 September 2024",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Rabiulakhir 1446H",
+      "gregorian_month": "October 2024",
+      "date": "2024-10-04",
+      "gregorian_date": "4 October 2024",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Jamadilawal 1446H",
+      "gregorian_month": "November 2024",
+      "date": "2024-11-03",
+      "gregorian_date": "3 November 2024",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Jamadialkhir 1446H",
+      "gregorian_month": "December 2024",
+      "date": "2024-12-03",
+      "gregorian_date": "3 December 2024",
+      "day": "Tuesday"
+    }
+  ],
+  "events": [
+    {
+      "event": "Israk Mikraj",
+      "hijri_date": "27 Rejab 1445",
+      "date": "2024-02-08",
+      "gregorian_date": "8 February 2024",
+      "day": "Thursday"
+    },
+    {
+      "event": "Nisfu Syaaban",
+      "hijri_date": "15 Syaaban 1445",
+      "date": "2024-02-25",
+      "gregorian_date": "25 February 2024",
+      "day": "Sunday"
+    },
+    {
+      "event": "Beginning of Fasting",
+      "hijri_date": "1 Ramadhan 1445",
+      "date": "2024-03-12",
+      "gregorian_date": "12 March 2024",
+      "day": "Tuesday"
+    },
+    {
+      "event": "Nuzul Quran",
+      "hijri_date": "17 Ramadhan 1445",
+      "date": "2024-03-28",
+      "gregorian_date": "28 March 2024",
+      "day": "Thursday"
+    },
+    {
+      "event": "Hari Raya Aidilfitri",
+      "hijri_date": "1 Syawal 1445",
+      "date": "2024-04-10",
+      "gregorian_date": "10 April 2024",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Hari Raya Aidiladha",
+      "hijri_date": "10 Zulhijjah 1445",
+      "date": "2024-06-17",
+      "gregorian_date": "17 June 2024",
+      "day": "Monday"
+    },
+    {
+      "event": "Islamic New Year (1445H)",
+      "hijri_date": "1 Muharram 1446",
+      "date": "2024-07-07",
+      "gregorian_date": "7 July 2024",
+      "day": "Sunday"
+    },
+    {
+      "event": "Asyura Day",
+      "hijri_date": "10 Muharram 1446",
+      "date": "2024-07-16",
+      "gregorian_date": "16 July 2024",
+      "day": "Tuesday"
+    },
+    {
+      "event": "Prophet Muhammad's Birthday",
+      "hijri_date": "12 Rabiulawal 1446",
+      "date": "2024-09-16",
+      "gregorian_date": "16 September 2024",
+      "day": "Monday"
+    }
+  ]
+}

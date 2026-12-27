@@ -1,0 +1,8 @@
+# Official MUIS PDFs are stored locally only (not committed/pushed to GitHub).
+# Run ./scripts/download_muis_pdfs.sh to fetch them directly from muis.gov.sg.
+MUIS_PDF/
+*.pdf
+
+__pycache__/
+*.pyc
+.DS_Store

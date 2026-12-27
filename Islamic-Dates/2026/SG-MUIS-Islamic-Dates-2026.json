@@ -1,0 +1,159 @@
+{
+  "year": 2026,
+  "source": "MUIS (Majlis Ugama Islam Singapura)",
+  "source_url": "https://isomer-user-content.by.gov.sg/48/6f89c0a6-757b-4c4e-ab89-d451aa6405db/Key%20Islamic%20dates%202026.pdf",
+  "pulled_at": "2026-12-27T10:30:35+08:00",
+  "hijri_months_count": 12,
+  "events_count": 9,
+  "hijri_months": [
+    {
+      "hijri_date": "1 Syaaban 1447H",
+      "gregorian_month": "January 2026",
+      "date": "2026-01-20",
+      "gregorian_date": "20 January 2026",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Ramadhan 1447H",
+      "gregorian_month": "February 2026",
+      "date": "2026-02-19",
+      "gregorian_date": "19 February 2026",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Syawal 1447H",
+      "gregorian_month": "March 2026",
+      "date": "2026-03-21",
+      "gregorian_date": "21 March 2026",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Zulkaedah 1447H",
+      "gregorian_month": "April 2026",
+      "date": "2026-04-19",
+      "gregorian_date": "19 April 2026",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Zulhijjah 1447H",
+      "gregorian_month": "May 2026",
+      "date": "2026-05-18",
+      "gregorian_date": "18 May 2026",
+      "day": "Monday"
+    },
+    {
+      "hijri_date": "1 Muharram 1447H",
+      "gregorian_month": "June 2026",
+      "date": "2026-06-17",
+      "gregorian_date": "17 June 2026",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Safar 1448H",
+      "gregorian_month": "July 2026",
+      "date": "2026-07-16",
+      "gregorian_date": "16 July 2026",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Rabiulawal 1448H",
+      "gregorian_month": "August 2026",
+      "date": "2026-08-14",
+      "gregorian_date": "14 August 2026",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Rabiulakhir 1448H",
+      "gregorian_month": "September 2026",
+      "date": "2026-09-13",
+      "gregorian_date": "13 September 2026",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Jamadilawal 1448H",
+      "gregorian_month": "October 2026",
+      "date": "2026-10-12",
+      "gregorian_date": "12 October 2026",
+      "day": "Monday"
+    },
+    {
+      "hijri_date": "1 Jamadilakhir 1448H",
+      "gregorian_month": "November 2026",
+      "date": "2026-11-11",
+      "gregorian_date": "11 November 2026",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Rejab 1448H",
+      "gregorian_month": "December 2026",
+      "date": "2026-12-11",
+      "gregorian_date": "11 December 2026",
+      "day": "Friday"
+    }
+  ],
+  "events": [
+    {
+      "event": "Israk Mikraj",
+      "hijri_date": "27 Rejab 1447H",
+      "date": "2026-01-17",
+      "gregorian_date": "17 January 2026",
+      "day": "Saturday"
+    },
+    {
+      "event": "Nisfu Syaaban",
+      "hijri_date": "15 Syaaban 1447H",
+      "date": "2026-02-03",
+      "gregorian_date": "3 February 2026",
+      "day": "Tuesday"
+    },
+    {
+      "event": "Beginning of Fasting",
+      "hijri_date": "1 Ramadhan 1447H",
+      "date": "2026-02-19",
+      "gregorian_date": "19 February 2026",
+      "day": "Thursday"
+    },
+    {
+      "event": "Nuzul Quran",
+      "hijri_date": "17 Ramadhan 1447H",
+      "date": "2026-03-07",
+      "gregorian_date": "7 March 2026",
+      "day": "Saturday"
+    },
+    {
+      "event": "Hari Raya Aidilfitri",
+      "hijri_date": "1 Syawal 1447H",
+      "date": "2026-03-21",
+      "gregorian_date": "21 March 2026",
+      "day": "Saturday"
+    },
+    {
+      "event": "Hari Raya Aidiladha",
+      "hijri_date": "10 Zulhijjah 1447H",
+      "date": "2026-05-27",
+      "gregorian_date": "27 May 2026",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Islamic New Year (1448H)",
+      "hijri_date": "1 Muharram 1448H",
+      "date": "2026-06-17",
+      "gregorian_date": "17 June 2026",
+      "day": "Wednesday"
+    },
+    {
+      "event": "Asyura Day",
+      "hijri_date": "10 Muharram 1448H",
+      "date": "2026-06-26",
+      "gregorian_date": "26 June 2026",
+      "day": "Friday"
+    },
+    {
+      "event": "Prophet Muhammad's Birthday",
+      "hijri_date": "12 Rabiulawal 1448H",
+      "date": "2026-08-25",
+      "gregorian_date": "25 August 2026",
+      "day": "Tuesday"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "year": 2025,
+  "source": "MUIS (Majlis Ugama Islam Singapura)",
+  "source_url": "https://isomer-user-content.by.gov.sg/48/dfde2135-387e-4448-97b5-7a7a77068f46/Key%20Islamic%20Dates%202025.pdf",
+  "pulled_at": "2026-12-27T10:30:35+08:00",
+  "hijri_months_count": 13,
+  "events_count": 9,
+  "hijri_months": [
+    {
+      "hijri_date": "1 Rejab 1446H",
+      "gregorian_month": "January 2025",
+      "date": "2025-01-01",
+      "gregorian_date": "1 January 2025",
+      "day": "Wednesday"
+    },
+    {
+      "hijri_date": "1 Syaaban 1446H",
+      "gregorian_month": "January 2025",
+      "date": "2025-01-31",
+      "gregorian_date": "31 January 2025",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Ramadhan 1446H",
+      "gregorian_month": "March 2025",
+      "date": "2025-03-02",
+      "gregorian_date": "2 March 2025",
+      "day": "Sunday"
+    },
+    {
+      "hijri_date": "1 Syawal 1446H",
+      "gregorian_month": "March 2025",
+      "date": "2025-03-31",
+      "gregorian_date": "31 March 2025",
+      "day": "Monday"
+    },
+    {
+      "hijri_date": "1 Zulkaedah 1446H",
+      "gregorian_month": "April 2025",
+      "date": "2025-04-29",
+      "gregorian_date": "29 April 2025",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Zulhijjah 1446H",
+      "gregorian_month": "May 2025",
+      "date": "2025-05-29",
+      "gregorian_date": "29 May 2025",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Muharram 1447H",
+      "gregorian_month": "June 2025",
+      "date": "2025-06-27",
+      "gregorian_date": "27 June 2025",
+      "day": "Friday"
+    },
+    {
+      "hijri_date": "1 Safar 1447H",
+      "gregorian_month": "July 2025",
+      "date": "2025-07-26",
+      "gregorian_date": "26 July 2025",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Rabiulawal 1447H",
+      "gregorian_month": "August 2025",
+      "date": "2025-08-25",
+      "gregorian_date": "25 August 2025",
+      "day": "Monday"
+    },
+    {
+      "hijri_date": "1 Rabiulakhir 1447H",
+      "gregorian_month": "September 2025",
+      "date": "2025-09-23",
+      "gregorian_date": "23 September 2025",
+      "day": "Tuesday"
+    },
+    {
+      "hijri_date": "1 Jamadilawal 1447H",
+      "gregorian_month": "October 2025",
+      "date": "2025-10-23",
+      "gregorian_date": "23 October 2025",
+      "day": "Thursday"
+    },
+    {
+      "hijri_date": "1 Jamadialkhir 1447H",
+      "gregorian_month": "November 2025",
+      "date": "2025-11-22",
+      "gregorian_date": "22 November 2025",
+      "day": "Saturday"
+    },
+    {
+      "hijri_date": "1 Rejab 1447H",
+      "gregorian_month": "December 2025",
+      "date": "2025-12-22",
+      "gregorian_date": "22 December 2025",
+      "day": "Monday"
+    }
+  ],
+  "events": [
+    {
+      "event": "Israk Mikraj",
+      "hijri_date": "27 Rejab 1446H",
+      "date": "2025-01-27",
+      "gregorian_date": "27 January 2025",
+      "day": "Monday"
+    },
+    {
+      "event": "Nisfu Syaaban",
+      "hijri_date": "15 Syaaban 1446H",
+      "date": "2025-02-14",
+      "gregorian_date": "14 February 2025",
+      "day": "Friday"
+    },
+    {
+      "event": "Beginning of Fasting",
+      "hijri_date": "1 Ramadan 1446H",
+      "date": "2025-03-02",
+      "gregorian_date": "2 March 2025",
+      "day": "Sunday"
+    },
+    {
+      "event": "Nuzul Quran",
+      "hijri_date": "17 Ramadan 1446H",
+      "date": "2025-03-18",
+      "gregorian_date": "18 March 2025",
+      "day": "Tuesday"
+    },
+    {
+      "event": "Hari Raya Aidilfitri",
+      "hijri_date": "1 Syawal 1446H",
+      "date": "2025-03-31",
+      "gregorian_date": "31 March 2025",
+      "day": "Monday"
+    },
+    {
+      "event": "Hari Raya Aidiladha",
+      "hijri_date": "10 Zulhijjah 1446H",
+      "date": "2025-06-07",
+      "gregorian_date": "7 June 2025",
+      "day": "Saturday"
+    },
+    {
+      "event": "Islamic New Year (1447H)",
+      "hijri_date": "1 Muharram 1447H",
+      "date": "2025-06-27",
+      "gregorian_date": "27 June 2025",
+      "day": "Friday"
+    },
+    {
+      "event": "Asyura Day",
+      "hijri_date": "10 Muharram 1447H",
+      "date": "2025-07-06",
+      "gregorian_date": "6 July 2025",
+      "day": "Sunday"
+    },
+    {
+      "event": "Prophet Muhammad's Birthday",
+      "hijri_date": "12 Rabiulawal 1447H",
+      "date": "2025-09-05",
+      "gregorian_date": "5 September 2025",
+      "day": "Friday"
+    }
+  ]
+}
