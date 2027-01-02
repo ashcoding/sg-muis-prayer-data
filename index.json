@@ -1,7 +1,7 @@
 {
   "repository": "ashcoding/sg-muis-prayer-data",
   "raw_base_url": "https://raw.githubusercontent.com/ashcoding/sg-muis-prayer-data/main",
-  "updated_at": "2026-12-27",
+  "updated_at": "2027-01-02",
   "years": [2024, 2025, 2026, 2027],
   "datagov_collection_id": "2312",
   "datasets": {
@@ -9,25 +9,29 @@
       "datagov_dataset_id": "d_dddc19f6c90edd7cff6b57494630ad29",
       "in_collection_2312": true,
       "prayer_times": "Year/2024/SG-MUIS-Prayer-Time-2024.json",
-      "islamic_dates": "Islamic-Dates/2024/SG-MUIS-Islamic-Dates-2024.json"
+      "islamic_dates": "Islamic-Dates/2024/SG-MUIS-Islamic-Dates-2024.json",
+      "islamic_calendar": "Islamic-Calendar/2024/SG-MUIS-Islamic-Calendar-2024.json"
     },
     "2025": {
       "datagov_dataset_id": "d_e81ea2337599b674c4f645c1af93e0dc",
       "in_collection_2312": true,
       "prayer_times": "Year/2025/SG-MUIS-Prayer-Time-2025.json",
-      "islamic_dates": "Islamic-Dates/2025/SG-MUIS-Islamic-Dates-2025.json"
+      "islamic_dates": "Islamic-Dates/2025/SG-MUIS-Islamic-Dates-2025.json",
+      "islamic_calendar": "Islamic-Calendar/2025/SG-MUIS-Islamic-Calendar-2025.json"
     },
     "2026": {
       "datagov_dataset_id": "d_d441e7242e78efc566024dd5b0d9829c",
       "in_collection_2312": true,
       "prayer_times": "Year/2026/SG-MUIS-Prayer-Time-2026.json",
-      "islamic_dates": "Islamic-Dates/2026/SG-MUIS-Islamic-Dates-2026.json"
+      "islamic_dates": "Islamic-Dates/2026/SG-MUIS-Islamic-Dates-2026.json",
+      "islamic_calendar": "Islamic-Calendar/2026/SG-MUIS-Islamic-Calendar-2026.json"
     },
     "2027": {
       "datagov_dataset_id": "d_834d4037a006fcf90d5793012bf67ba9",
       "in_collection_2312": false,
       "prayer_times": "Year/2027/SG-MUIS-Prayer-Time-2027.json",
-      "islamic_dates": "Islamic-Dates/2027/SG-MUIS-Islamic-Dates-2027.json"
+      "islamic_dates": "Islamic-Dates/2027/SG-MUIS-Islamic-Dates-2027.json",
+      "islamic_calendar": "Islamic-Calendar/2027/SG-MUIS-Islamic-Calendar-2027.json"
     }
   }
 }

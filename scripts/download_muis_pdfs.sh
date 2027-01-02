@@ -27,7 +27,13 @@ download "https://isomer-user-content.by.gov.sg/48/6f89c0a6-757b-4c4e-ab89-d451a
 download "https://isomer-user-content.by.gov.sg/48/dfde2135-387e-4448-97b5-7a7a77068f46/Key%20Islamic%20Dates%202025.pdf" "Key Islamic Dates 2025.pdf"
 download "https://isomer-user-content.by.gov.sg/48/18c40c0c-3f6d-4717-a0e3-6ea13c057533/Key%20Islamic%20Dates%202024.pdf" "Key Islamic Dates 2024.pdf"
 
-echo "All 8 official MUIS PDFs downloaded to ${PDF_DIR}."
+# Official MUIS Islamic Calendar (https://www.muis.gov.sg/resources/islamic-calendar/)
+download "https://isomer-user-content.by.gov.sg/48/7b56baae-db9c-4cf6-82f4-5deeacf04e49/Islamic%20Calendar%202027M_Final.pdf" "Islamic Calendar 2027.pdf"
+download "https://isomer-user-content.by.gov.sg/48/30c9ddc1-63ce-44e2-bb15-7852382c98d9/Islamic%20calendar%202026.pdf" "Islamic Calendar 2026.pdf"
+download "https://isomer-user-content.by.gov.sg/48/6ba10401-3c4b-4976-8a88-9e0b141e1fb6/Islamic%20Calendar%202025.pdf" "Islamic Calendar 2025.pdf"
+download "https://isomer-user-content.by.gov.sg/48/fedb241e-25d1-4c24-a27c-94b4b7812726/Islamic%20Calendar%202024.pdf" "Islamic Calendar 2024.pdf"
+
+echo "All 12 official MUIS PDFs downloaded to ${PDF_DIR}."
 
 if [[ -f "${REPO_ROOT}/CHECKSUMS_MUIS_PDF.sha256" ]]; then
   echo "Verifying downloaded PDFs against CHECKSUMS_MUIS_PDF.sha256..."

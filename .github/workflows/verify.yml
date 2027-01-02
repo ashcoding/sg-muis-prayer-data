@@ -29,7 +29,7 @@ jobs:
       - name: Validate JSON files
         run: |
           python3 -m json.tool index.json > /dev/null
-          for f in Year/*/*.json Islamic-Dates/*/*.json; do
+          for f in Year/*/*.json Islamic-Dates/*/*.json Islamic-Calendar/*/*.json; do
             python3 -m json.tool "$f" > /dev/null
           done
 
@@ -41,6 +41,9 @@ jobs:
 
       - name: Cross-check JSON prayer times against official MUIS PDFs
         run: python3 scripts/verify_json_vs_pdf.py
+
+      - name: Cross-check daily Islamic Calendar against MUIS PDFs & Key Islamic Dates
+        run: python3 scripts/verify_islamic_calendar.py
 
       - name: Open GitHub Issue on scheduled verification failure
         if: failure() && github.event_name == 'schedule'
